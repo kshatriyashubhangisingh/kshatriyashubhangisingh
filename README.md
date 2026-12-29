@@ -44,44 +44,6 @@ PHILOSOPHY     : Learn continuously. Build creatively. Improve constantly.
 <tr>
 <td width="50%" valign="top">
 
-### ✦ Int-Kahaniyaan
-
-**Official MVSR College Event Website**
-
-An interactive event website developed for MVSR College, combining modern frontend technologies with immersive 3D visuals.
-
-**Highlights**
-- Built with React 19 and TypeScript
-- Interactive 3D scenes using Three.js
-- Responsive, cross-device design
-- Custom typography and visual styling
-- Delivered for live institutional use
-
-<a href="https://int-kahaniyaan.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20WEBSITE-3984C6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live website"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Mosaic Club
-
-**Interactive Web Platform**
-
-A multi-feature web platform featuring a modern interface and integrated payment functionality.
-
-**Highlights**
-- React 19 and TypeScript
-- Responsive UI/UX design
-- Razorpay payment gateway integration
-- Modular component architecture
-- Maintainable frontend development
-
-<a href="https://mosaic-club.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20WEBSITE-3984C6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live website"/></a>
-
-</td>
-</tr>
-</table>
-
----
 
 ## 03 / TECHNICAL SKILLS
 
@@ -103,12 +65,11 @@ A multi-feature web platform featuring a modern interface and integrated payment
 <img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql,git,github,vscode,figma&theme=light" alt="Development tools and databases"/>
 </p>
 
-### AI/ML & Data Science
+### AI/ML
 
 <p>
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-EAF5FF?style=for-the-badge&logo=googlegemini&logoColor=2463A6" alt="Artificial intelligence"/>
 <img src="https://img.shields.io/badge/Machine%20Learning-EAF5FF?style=for-the-badge&logo=scikitlearn&logoColor=2463A6" alt="Machine learning"/>
-<img src="https://img.shields.io/badge/Data%20Science-EAF5FF?style=for-the-badge&logo=python&logoColor=2463A6" alt="Data science"/>
 </p>
 
 ### Other Technologies
@@ -139,19 +100,6 @@ Currently developing foundational knowledge in machine learning, neural networks
 
 </box>
 
----
-
-## 05 / EXPERIENCE
-
-### Private Tutor — Pre-Primary & Grade 10 Students
-
-*Ongoing*
-
-- Teach foundational academic subjects to students at different learning levels.
-- Adapt explanations and teaching methods to individual learning needs.
-- Develop communication, patience, mentoring, and time-management skills.
-
----
 
 ## 06 / LEADERSHIP & ACTIVITIES
 
